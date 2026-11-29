@@ -26,11 +26,26 @@ cv:
         start_date: "2019-09"
         end_date: "2023-06"
 
-    Professional Experience:
+    Experience:
       - company: Air Force Research Laboratory
-        position: Graduate Student Researcher
+        position: Graduate Student Research Intern
         start_date: "2026-05"
         end_date: "2026-08"
+
+      - company: Adaptive Hybrid Systems Lab, UCSD
+        position: Undergraduate Research Intern
+        start_date: "2023-01"
+        end_date: "2023-06"
+
+      - company: Team Inspiration Robotics
+        position: Drone Team
+        start_date: "2022-06"
+        end_date: "2022-10"
+
+      - company: Medical Imaging Research (ECE SRIP, UCSD)
+        position: Undergraduate Research Intern
+        start_date: "2021-01"
+        end_date: "2021-10"
 
     Selected Awards & Honors:
       - title: Best Student Paper Award
