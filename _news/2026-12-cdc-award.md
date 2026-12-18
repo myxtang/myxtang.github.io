@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-I received the <strong>Best Student Paper Award</strong> at the 2026 IEEE Conference on Decision & Control
+I received the <strong>Best Student Paper Award</strong> at the 2026 IEEE Conference on Decision and Control
