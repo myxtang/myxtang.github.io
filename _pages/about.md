@@ -1,7 +1,7 @@
 ---
 layout: clean-home
 permalink: /
-eyebrow: Ph.D. Student · Electrical and Computer Engineering · UC San Diego # small line under your name
+eyebrow: PhD Student · Electrical and Computer Engineering · UC San Diego # small line under your name
 
 profile:
   image: prof_pic.jpg # in assets/img/
